@@ -56,40 +56,22 @@ Zero-config CLI (`npx episteme-check <url>`), GitHub Action, and self-healing le
 
 <br/>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/SreeNaresh1/ThesisDefender">
-        <img src="assets/card-thesis.svg" alt="ThesisDefender" width="100%" />
-      </a>
-      <br/>
-      <sub><a href="https://thesis-defender-jadm.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/SreeNaresh1/ThesisDefender">Repository</a></sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/SreeNaresh1/ThesisDefender-Kaggle">
-        <img src="assets/card-thesis-kaggle.svg" alt="ThesisDefender (Kaggle)" width="100%" />
-      </a>
-      <br/>
-      <sub><a href="https://thesis-defender-kaggle.vercel.app">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/SreeNaresh1/ThesisDefender-Kaggle">Repository</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/SreeNaresh1/Counterfactual-XI">
-        <img src="assets/card-counterfactual.svg" alt="Counterfactual-XI" width="100%" />
-      </a>
-      <br/>
-      <sub><a href="https://counterfactual-xi.vercel.app">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/SreeNaresh1/Counterfactual-XI">Repository</a></sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/SreeNaresh1/uniflow-ai-study-planner">
-        <img src="assets/card-uniflow.svg" alt="UniFlow" width="100%" />
-      </a>
-      <br/>
-      <sub><a href="https://github.com/SreeNaresh1/uniflow-ai-study-planner">Repository</a></sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/SreeNaresh1/ThesisDefender"><img src="assets/card-thesis.svg" alt="ThesisDefender" width="100%" /></a>
+</p>
+<p>
+  <a href="https://github.com/SreeNaresh1/ThesisDefender-Kaggle"><img src="assets/card-thesis-kaggle.svg" alt="ThesisDefender (Kaggle)" width="100%" /></a>
+</p>
+<p>
+  <a href="https://github.com/SreeNaresh1/Counterfactual-XI"><img src="assets/card-counterfactual.svg" alt="Counterfactual-XI" width="100%" /></a>
+</p>
+<p>
+  <a href="https://github.com/SreeNaresh1/uniflow-ai-study-planner"><img src="assets/card-uniflow.svg" alt="UniFlow" width="100%" /></a>
+</p>
+
+<p align="center">
+  <sub>Live demos: <a href="https://thesis-defender-jadm.vercel.app/">ThesisDefender</a> &nbsp;·&nbsp; <a href="https://thesis-defender-kaggle.vercel.app">ThesisDefender (Kaggle)</a> &nbsp;·&nbsp; <a href="https://counterfactual-xi.vercel.app">Counterfactual-XI</a></sub>
+</p>
 
 <br/>
 <img src="assets/divider.svg" alt="" width="100%" />
