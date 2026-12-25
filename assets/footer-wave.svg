@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="84" viewBox="0 0 960 84" role="img" aria-label="Sree Naresh A footer">
+  <defs>
+    <linearGradient id="fgrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0f14"/>
+      <stop offset="50%" stop-color="#0d1721"/>
+      <stop offset="100%" stop-color="#0b0f14"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="960" height="84" rx="12"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .txt { font-size: 11px; font-weight: 600; fill: #7d8da0; letter-spacing: 0.9px; }
+      .w { animation: wp 4.5s ease-in-out infinite; }
+      @keyframes wp { 0%, 100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.9; } }
+    </style>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="960" height="84" fill="url(#fgrad)"/>
+    <path class="w" d="M0,56 Q120,26 240,54 T480,52 T720,56 T960,44" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+    <path class="w" d="M0,66 Q160,42 320,64 T640,60 T960,58" fill="none" stroke="#3fb950" stroke-width="1.1"/>
+    <text class="mono txt" x="480" y="34" text-anchor="middle">BUILDING PRACTICAL SYSTEMS · LEARNING BY SHIPPING</text>
+    <rect x="0.5" y="0.5" width="959" height="83" rx="12" fill="none" stroke="#263140" stroke-width="1"/>
+  </g>
+</svg>
