@@ -100,17 +100,21 @@ Zero-config CLI (`npx episteme-check <url>`), GitHub Action, and self-healing le
 
 <br/>
 
+<br/>
+<img src="assets/divider.svg" alt="" width="100%" />
+
 ### Credentials
 
-- **Python for Everybody Specialization** — University of Michigan (Coursera)
-- **Python Gold Badge** — HackerRank
-- **Google ADK Agents Intensive** — Google / Kaggle
-- **Microsoft Agents League** — [ThesisDefender](https://github.com/SreeNaresh1/ThesisDefender)
-- **Kaggle Competitions** — Active participant
+<img src="assets/credentials.svg" alt="Certifications and achievements" width="100%" />
 
+<br/>
 <br/>
 
 <div align="center">
+
+Open to open-source collaborations, engineering internships, and technical feedback — reach out on [LinkedIn](https://www.linkedin.com/in/sree-naresh-a-1762b8329/).
+
+<br/>
 
 <img src="assets/footer-wave.svg" alt="Building practical systems — learning by shipping" width="100%" />
 
