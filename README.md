@@ -41,13 +41,11 @@ Runnable Docker Compose failure labs for **thundering herd**, **cascading retry 
 
 Zero-config CLI (`npx episteme-check <url>`), GitHub Action, and self-healing learning-path engine that detects **dead links and hidden course paywalls** via DOM inspection and Schema.org `isAccessibleForFree`.
 
-```bash
-npx episteme-check https://docs.python.org/3/tutorial/
-```
-
 <a href="https://github.com/SreeNaresh1/episteme-ai">
-  <img src="https://raw.githubusercontent.com/SreeNaresh1/episteme-ai/main/public/screenshots/demo.gif" alt="Episteme AI live paywall detection and self-healing swap demo" width="100%" />
+  <img src="assets/episteme-demo.svg" alt="episteme-check CLI animated demo: verified free course, paywall detected, and self-healing swap" width="100%" />
 </a>
+
+<sub>Try it right now: <code>npx episteme-check https://docs.python.org/3/tutorial/</code> &nbsp;·&nbsp; <a href="https://episteme-ai-one.vercel.app">Open full web app</a></sub>
 
 <br/>
 <img src="assets/divider.svg" alt="" width="100%" />
@@ -58,12 +56,40 @@ npx episteme-check https://docs.python.org/3/tutorial/
 
 <br/>
 
-| Project | Summary | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| [**ThesisDefender**](https://github.com/SreeNaresh1/ThesisDefender) | Adversarial reasoning agent built for Microsoft Agents League — steel-mans a claim, builds a counter-attack, and isolates the weakest link. | `LLM Applications` `Multi-Agent Systems` | [Demo](https://thesis-defender-jadm.vercel.app/) · [Repo](https://github.com/SreeNaresh1/ThesisDefender) |
-| [**ThesisDefender (Kaggle)**](https://github.com/SreeNaresh1/ThesisDefender-Kaggle) | Multi-agent system that stress-tests arguments, exposes hidden assumptions, and generates stronger revisions. | `Google ADK` `MCP` `Python` | [Demo](https://thesis-defender-kaggle.vercel.app) · [Repo](https://github.com/SreeNaresh1/ThesisDefender-Kaggle) |
-| [**Counterfactual-XI**](https://github.com/SreeNaresh1/Counterfactual-XI) | IPL ball-by-ball win-probability platform with SHAP explainability and real-time counterfactual simulation. | `Python` `XGBoost` `SHAP` `FastAPI` | [Demo](https://counterfactual-xi.vercel.app) · [Repo](https://github.com/SreeNaresh1/Counterfactual-XI) |
-| [**UniFlow**](https://github.com/SreeNaresh1/uniflow-ai-study-planner) | Multi-agent study planner that converts academic syllabi into personalized schedules with on-demand concept explanations. | `Gemini` `Python` `Google Cloud Run` | [Repo](https://github.com/SreeNaresh1/uniflow-ai-study-planner) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/SreeNaresh1/ThesisDefender">
+        <img src="assets/card-thesis.svg" alt="ThesisDefender" width="100%" />
+      </a>
+      <br/>
+      <sub><a href="https://thesis-defender-jadm.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/SreeNaresh1/ThesisDefender">Repository</a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/SreeNaresh1/ThesisDefender-Kaggle">
+        <img src="assets/card-thesis-kaggle.svg" alt="ThesisDefender (Kaggle)" width="100%" />
+      </a>
+      <br/>
+      <sub><a href="https://thesis-defender-kaggle.vercel.app">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/SreeNaresh1/ThesisDefender-Kaggle">Repository</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/SreeNaresh1/Counterfactual-XI">
+        <img src="assets/card-counterfactual.svg" alt="Counterfactual-XI" width="100%" />
+      </a>
+      <br/>
+      <sub><a href="https://counterfactual-xi.vercel.app">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/SreeNaresh1/Counterfactual-XI">Repository</a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/SreeNaresh1/uniflow-ai-study-planner">
+        <img src="assets/card-uniflow.svg" alt="UniFlow" width="100%" />
+      </a>
+      <br/>
+      <sub><a href="https://github.com/SreeNaresh1/uniflow-ai-study-planner">Repository</a></sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 <img src="assets/divider.svg" alt="" width="100%" />

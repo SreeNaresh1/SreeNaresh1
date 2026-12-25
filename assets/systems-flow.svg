@@ -1,67 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-label="Systems and focus areas map">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="186" viewBox="0 0 960 186" role="img" aria-label="Engineering domains and active builds">
   <defs>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .hdr { font-size: 10.5px; font-weight: 700; fill: #7d8da0; letter-spacing: 0.9px; }
-      .node-tag { font-size: 9.5px; font-weight: 700; fill: #5f7085; letter-spacing: 0.7px; }
-      .node-title { font-size: 14px; font-weight: 700; fill: #f0f6fc; }
-      .node-sub { font-size: 10.5px; font-weight: 500; fill: #8b9bb0; }
-      .flow { stroke-dasharray: 5 5; animation: dash 1.8s linear infinite; }
+      .hdr { font-size: 13px; font-weight: 700; fill: #9fb0c3; letter-spacing: 0.8px; }
+      .node-tag { font-size: 11.5px; font-weight: 700; fill: #7d8da0; letter-spacing: 0.6px; }
+      .node-title { font-size: 17px; font-weight: 800; fill: #f0f6fc; }
+      .node-sub { font-size: 13px; font-weight: 500; fill: #b0c0d2; }
+      .flow { stroke-dasharray: 6 6; animation: dash 1.8s linear infinite; }
       .dot { animation: glow 2.6s ease-in-out infinite; }
       .dot2 { animation: glow 2.6s ease-in-out infinite 0.65s; }
       .dot3 { animation: glow 2.6s ease-in-out infinite 1.3s; }
       .dot4 { animation: glow 2.6s ease-in-out infinite 1.95s; }
-      @keyframes dash { to { stroke-dashoffset: -20; } }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
       @keyframes glow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
     </style>
   </defs>
 
-  <rect width="960" height="168" rx="12" fill="#0d1117" stroke="#263140" stroke-width="1"/>
-  <text class="mono hdr" x="26" y="28">ENGINEERING DOMAINS · ACTIVE BUILDS</text>
+  <rect width="960" height="186" rx="12" fill="#0d1117" stroke="#263140" stroke-width="1"/>
+  <text class="mono hdr" x="26" y="32">ENGINEERING DOMAINS · ACTIVE BUILDS</text>
 
-  <!-- Animated connectors -->
-  <line class="flow" x1="228" y1="95" x2="262" y2="95" stroke="#38bdf8" stroke-width="1.6"/>
-  <line class="flow" x1="464" y1="95" x2="498" y2="95" stroke="#3fb950" stroke-width="1.6"/>
-  <line class="flow" x1="700" y1="95" x2="734" y2="95" stroke="#38bdf8" stroke-width="1.6"/>
+  <!-- Flush animated connectors -->
+  <line class="flow" x1="230" y1="106" x2="262" y2="106" stroke="#38bdf8" stroke-width="2"/>
+  <line class="flow" x1="466" y1="106" x2="498" y2="106" stroke="#3fb950" stroke-width="2"/>
+  <line class="flow" x1="702" y1="106" x2="734" y2="106" stroke="#38bdf8" stroke-width="2"/>
 
   <!-- Node 1 -->
-  <g transform="translate(26, 46)">
-    <rect width="202" height="98" rx="8" fill="#131922" stroke="#253244"/>
-    <circle class="dot" cx="18" cy="20" r="4" fill="#38bdf8"/>
-    <text class="mono node-tag" x="29" y="23.5">01 · REASONING</text>
-    <text class="sans node-title" x="16" y="50">Agentic AI</text>
-    <text class="sans node-sub" x="16" y="70">ThesisDefender &amp; UniFlow</text>
-    <text class="mono node-tag" x="16" y="86">GOOGLE ADK · GEMINI · MCP</text>
+  <g transform="translate(26, 50)">
+    <rect width="204" height="114" rx="9" fill="#131922" stroke="#253244"/>
+    <circle class="dot" cx="18" cy="22" r="5" fill="#38bdf8"/>
+    <text class="mono node-tag" x="31" y="26">01 · REASONING</text>
+    <text class="sans node-title" x="16" y="56">Agentic AI</text>
+    <text class="sans node-sub" x="16" y="79">ThesisDefender &amp; UniFlow</text>
+    <text class="mono node-tag" x="16" y="100">ADK · GEMINI · MCP</text>
   </g>
 
   <!-- Node 2 -->
-  <g transform="translate(262, 46)">
-    <rect width="202" height="98" rx="8" fill="#131922" stroke="#253244"/>
-    <circle class="dot2" cx="18" cy="20" r="4" fill="#3fb950"/>
-    <text class="mono node-tag" x="29" y="23.5">02 · TOOLING</text>
-    <text class="sans node-title" x="16" y="50">Verification &amp; CI</text>
-    <text class="sans node-sub" x="16" y="70">Episteme &amp; episteme-check</text>
-    <text class="mono node-tag" x="16" y="86">CLI · NPM · GITHUB ACTION</text>
+  <g transform="translate(262, 50)">
+    <rect width="204" height="114" rx="9" fill="#131922" stroke="#253244"/>
+    <circle class="dot2" cx="18" cy="22" r="5" fill="#3fb950"/>
+    <text class="mono node-tag" x="31" y="26">02 · TOOLING</text>
+    <text class="sans node-title" x="16" y="56">Verification &amp; CI</text>
+    <text class="sans node-sub" x="16" y="79">Episteme &amp; CLI</text>
+    <text class="mono node-tag" x="16" y="100">NPM · ACTION · API</text>
   </g>
 
   <!-- Node 3 -->
-  <g transform="translate(498, 46)">
-    <rect width="202" height="98" rx="8" fill="#131922" stroke="#253244"/>
-    <circle class="dot3" cx="18" cy="20" r="4" fill="#38bdf8"/>
-    <text class="mono node-tag" x="29" y="23.5">03 · APPLIED ML</text>
-    <text class="sans node-title" x="16" y="50">Explainable ML</text>
-    <text class="sans node-sub" x="16" y="70">Counterfactual-XI</text>
-    <text class="mono node-tag" x="16" y="86">XGBOOST · SHAP · FASTAPI</text>
+  <g transform="translate(498, 50)">
+    <rect width="204" height="114" rx="9" fill="#131922" stroke="#253244"/>
+    <circle class="dot3" cx="18" cy="22" r="5" fill="#38bdf8"/>
+    <text class="mono node-tag" x="31" y="26">03 · APPLIED ML</text>
+    <text class="sans node-title" x="16" y="56">Explainable ML</text>
+    <text class="sans node-sub" x="16" y="79">Counterfactual-XI</text>
+    <text class="mono node-tag" x="16" y="100">XGBOOST · SHAP</text>
   </g>
 
   <!-- Node 4 -->
-  <g transform="translate(734, 46)">
-    <rect width="200" height="98" rx="8" fill="#131922" stroke="#253244"/>
-    <circle class="dot4" cx="18" cy="20" r="4" fill="#3fb950"/>
-    <text class="mono node-tag" x="29" y="23.5">04 · RELIABILITY</text>
-    <text class="sans node-title" x="16" y="50">Distributed Labs</text>
-    <text class="sans node-sub" x="16" y="70">IncidentLab</text>
-    <text class="mono node-tag" x="16" y="86">DOCKER · GRAFANA · K6</text>
+  <g transform="translate(734, 50)">
+    <rect width="200" height="114" rx="9" fill="#131922" stroke="#253244"/>
+    <circle class="dot4" cx="18" cy="22" r="5" fill="#3fb950"/>
+    <text class="mono node-tag" x="31" y="26">04 · RELIABILITY</text>
+    <text class="sans node-title" x="16" y="56">Distributed Labs</text>
+    <text class="sans node-sub" x="16" y="79">IncidentLab</text>
+    <text class="mono node-tag" x="16" y="100">DOCKER · GRAFANA</text>
   </g>
 </svg>

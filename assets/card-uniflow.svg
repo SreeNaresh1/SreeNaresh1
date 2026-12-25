@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="156" viewBox="0 0 468 156" role="img" aria-label="UniFlow">
+  <defs>
+    <clipPath id="c"><rect width="468" height="156" rx="11"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .tag { font-size: 11.5px; font-weight: 700; fill: #79c0ff; letter-spacing: 0.6px; }
+      .title { font-size: 20px; font-weight: 800; fill: #f0f6fc; }
+      .desc { font-size: 13.5px; font-weight: 500; fill: #b0c0d2; }
+      .chip { font-size: 11.5px; font-weight: 700; fill: #c9d1d9; }
+      .link { font-size: 12px; font-weight: 700; fill: #79c0ff; }
+      .dot { animation: p 2.8s ease-in-out infinite 2.1s; }
+      @keyframes p { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+  <rect width="468" height="156" rx="11" fill="#0d1117"/>
+  <rect x="0" y="0" width="468" height="3.5" fill="#38bdf8"/>
+  <rect x="0.6" y="0.6" width="466.8" height="154.8" rx="10.5" fill="none" stroke="#263140" stroke-width="1.2"/>
+  </g>
+  <circle class="dot" cx="22" cy="28" r="4.5" fill="#38bdf8"/>
+  <text class="mono tag" x="34" y="32">MULTI-AGENT PLANNER</text>
+  <text class="mono link" x="446" y="32" text-anchor="end">SOURCE ↗</text>
+  <text class="sans title" x="20" y="64">UniFlow</text>
+  <text class="sans desc" x="20" y="88">Converts academic syllabi into personalized</text>
+  <text class="sans desc" x="20" y="106">study schedules with concept explanations.</text>
+  <g transform="translate(20, 120)">
+    <rect width="74" height="24" rx="5" fill="#161f2c" stroke="#2b3a4d"/>
+    <text class="mono chip" x="37" y="16" text-anchor="middle">GEMINI</text>
+    <rect x="82" width="76" height="24" rx="5" fill="#161f2c" stroke="#2b3a4d"/>
+    <text class="mono chip" x="120" y="16" text-anchor="middle">PYTHON</text>
+    <rect x="166" width="98" height="24" rx="5" fill="#161f2c" stroke="#2b3a4d"/>
+    <text class="mono chip" x="215" y="16" text-anchor="middle">CLOUD RUN</text>
+  </g>
+</svg>

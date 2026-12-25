@@ -1,92 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="214" viewBox="0 0 960 214" role="img" aria-label="Technical stack of Sree Naresh A">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-label="Technical stack of Sree Naresh A">
   <defs>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .hdr { font-size: 10.5px; font-weight: 700; fill: #7d8da0; letter-spacing: 0.9px; }
-      .cat { font-size: 10px; font-weight: 700; fill: #38bdf8; letter-spacing: 0.8px; }
-      .cat-g { font-size: 10px; font-weight: 700; fill: #3fb950; letter-spacing: 0.8px; }
-      .item { font-size: 11px; font-weight: 600; fill: #e6edf3; }
+      .hdr { font-size: 13px; font-weight: 700; fill: #9fb0c3; letter-spacing: 0.8px; }
+      .cat { font-size: 12.5px; font-weight: 700; fill: #38bdf8; letter-spacing: 0.7px; }
+      .cat-g { font-size: 12.5px; font-weight: 700; fill: #3fb950; letter-spacing: 0.7px; }
+      .item { font-size: 13px; font-weight: 700; fill: #f0f6fc; }
       .pulse { animation: p 3s ease-in-out infinite; }
       .pulse2 { animation: p 3s ease-in-out infinite 1.5s; }
       @keyframes p { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
     </style>
   </defs>
 
-  <rect width="960" height="214" rx="12" fill="#0d1117" stroke="#263140" stroke-width="1"/>
-  <text class="mono hdr" x="26" y="28">CORE STACK · VERIFIED FROM PROFILE &amp; REPOSITORIES</text>
+  <rect width="960" height="248" rx="12" fill="#0d1117" stroke="#263140" stroke-width="1"/>
+  <text class="mono hdr" x="26" y="32">CORE STACK · VERIFIED FROM PROFILE &amp; REPOSITORIES</text>
 
   <!-- Row 1 Left: AI & Agentic AI -->
-  <g transform="translate(24, 44)">
-    <rect width="450" height="72" rx="8" fill="#131922" stroke="#222d3b"/>
-    <circle class="pulse" cx="18" cy="20" r="3.5" fill="#38bdf8"/>
-    <text class="mono cat" x="28" y="23.5">AI &amp; AGENTIC AI</text>
-    <g transform="translate(14, 34)">
-      <rect width="94" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="47" y="16" text-anchor="middle">Google ADK</text>
-      <rect x="102" width="68" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="136" y="16" text-anchor="middle">Gemini</text>
-      <rect x="178" width="52" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="204" y="16" text-anchor="middle">MCP</text>
-      <rect x="238" width="106" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="291" y="16" text-anchor="middle">Multi-Agent</text>
-      <rect x="352" width="70" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="387" y="16" text-anchor="middle">LLMs</text>
+  <g transform="translate(24, 50)">
+    <rect width="450" height="86" rx="9" fill="#131922" stroke="#222d3b"/>
+    <circle class="pulse" cx="20" cy="23" r="4.5" fill="#38bdf8"/>
+    <text class="mono cat" x="32" y="27.5">AI &amp; AGENTIC AI</text>
+    <g transform="translate(14, 42)">
+      <rect width="102" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="51" y="20" text-anchor="middle">Google ADK</text>
+      <rect x="110" width="74" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="147" y="20" text-anchor="middle">Gemini</text>
+      <rect x="192" width="54" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="219" y="20" text-anchor="middle">MCP</text>
+      <rect x="254" width="110" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="309" y="20" text-anchor="middle">Multi-Agent</text>
+      <rect x="372" width="52" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="398" y="20" text-anchor="middle">LLMs</text>
     </g>
   </g>
 
   <!-- Row 1 Right: AI / Machine Learning -->
-  <g transform="translate(486, 44)">
-    <rect width="450" height="72" rx="8" fill="#131922" stroke="#222d3b"/>
-    <circle class="pulse2" cx="18" cy="20" r="3.5" fill="#3fb950"/>
-    <text class="mono cat-g" x="28" y="23.5">AI / MACHINE LEARNING</text>
-    <g transform="translate(14, 34)">
-      <rect width="72" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="36" y="16" text-anchor="middle">Python</text>
-      <rect x="80" width="106" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="133" y="16" text-anchor="middle">Scikit-learn</text>
-      <rect x="194" width="76" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="232" y="16" text-anchor="middle">XGBoost</text>
-      <rect x="278" width="58" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="307" y="16" text-anchor="middle">SHAP</text>
-      <rect x="344" width="78" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="383" y="16" text-anchor="middle">Data Prep</text>
+  <g transform="translate(486, 50)">
+    <rect width="450" height="86" rx="9" fill="#131922" stroke="#222d3b"/>
+    <circle class="pulse2" cx="20" cy="23" r="4.5" fill="#3fb950"/>
+    <text class="mono cat-g" x="32" y="27.5">AI / MACHINE LEARNING</text>
+    <g transform="translate(14, 42)">
+      <rect width="70" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="35" y="20" text-anchor="middle">Python</text>
+      <rect x="76" width="108" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="130" y="20" text-anchor="middle">Scikit-learn</text>
+      <rect x="190" width="76" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="228" y="20" text-anchor="middle">XGBoost</text>
+      <rect x="272" width="56" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="300" y="20" text-anchor="middle">SHAP</text>
+      <rect x="334" width="88" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="378" y="20" text-anchor="middle">Data Prep</text>
     </g>
   </g>
 
   <!-- Row 2 Left: Software & Databases -->
-  <g transform="translate(24, 126)">
-    <rect width="450" height="72" rx="8" fill="#131922" stroke="#222d3b"/>
-    <circle class="pulse2" cx="18" cy="20" r="3.5" fill="#3fb950"/>
-    <text class="mono cat-g" x="28" y="23.5">SOFTWARE &amp; DATABASES</text>
-    <g transform="translate(14, 34)">
-      <rect width="78" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="39" y="16" text-anchor="middle">FastAPI</text>
-      <rect x="86" width="66" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="119" y="16" text-anchor="middle">React</text>
-      <rect x="160" width="94" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="207" y="16" text-anchor="middle">REST APIs</text>
-      <rect x="262" width="72" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="298" y="16" text-anchor="middle">MySQL</text>
+  <g transform="translate(24, 146)">
+    <rect width="450" height="86" rx="9" fill="#131922" stroke="#222d3b"/>
+    <circle class="pulse2" cx="20" cy="23" r="4.5" fill="#3fb950"/>
+    <text class="mono cat-g" x="32" y="27.5">SOFTWARE &amp; DATABASES</text>
+    <g transform="translate(14, 42)">
+      <rect width="84" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="42" y="20" text-anchor="middle">FastAPI</text>
+      <rect x="94" width="74" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="131" y="20" text-anchor="middle">React</text>
+      <rect x="178" width="104" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="230" y="20" text-anchor="middle">REST APIs</text>
+      <rect x="292" width="80" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="332" y="20" text-anchor="middle">MySQL</text>
     </g>
   </g>
 
   <!-- Row 2 Right: Cloud & DevOps -->
-  <g transform="translate(486, 126)">
-    <rect width="450" height="72" rx="8" fill="#131922" stroke="#222d3b"/>
-    <circle class="pulse" cx="18" cy="20" r="3.5" fill="#38bdf8"/>
-    <text class="mono cat" x="28" y="23.5">CLOUD &amp; DEVOPS</text>
-    <g transform="translate(14, 34)">
-      <rect width="70" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="35" y="16" text-anchor="middle">Docker</text>
-      <rect x="78" width="124" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="140" y="16" text-anchor="middle">GitHub Actions</text>
-      <rect x="210" width="98" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="259" y="16" text-anchor="middle">Cloud Run</text>
-      <rect x="316" width="48" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="340" y="16" text-anchor="middle">Git</text>
-      <rect x="372" width="50" height="24" rx="5" fill="#192330" stroke="#2b3a4d"/>
-      <text class="mono item" x="397" y="16" text-anchor="middle">k6</text>
+  <g transform="translate(486, 146)">
+    <rect width="450" height="86" rx="9" fill="#131922" stroke="#222d3b"/>
+    <circle class="pulse" cx="20" cy="23" r="4.5" fill="#38bdf8"/>
+    <text class="mono cat" x="32" y="27.5">CLOUD &amp; DEVOPS</text>
+    <g transform="translate(14, 42)">
+      <rect width="74" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="37" y="20" text-anchor="middle">Docker</text>
+      <rect x="82" width="136" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="150" y="20" text-anchor="middle">GitHub Actions</text>
+      <rect x="226" width="96" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="274" y="20" text-anchor="middle">Cloud Run</text>
+      <rect x="330" width="46" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="353" y="20" text-anchor="middle">Git</text>
+      <rect x="384" width="40" height="30" rx="6" fill="#192330" stroke="#2b3a4d"/>
+      <text class="mono item" x="404" y="20" text-anchor="middle">k6</text>
     </g>
   </g>
 </svg>
