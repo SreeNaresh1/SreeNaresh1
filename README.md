@@ -4,9 +4,10 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LIVE-c6ff4a?style=flat-square&logo=googlechrome&logoColor=black&labelColor=161b22)](https://sreenaresh1.github.io/)
 [![GitHub Followers](https://img.shields.io/github/followers/SreeNaresh1?style=flat-square&logo=github&label=FOLLOWERS&color=0d1117&labelColor=161b22)](https://github.com/SreeNaresh1?tab=followers)
 [![npm: episteme-check](https://img.shields.io/npm/v/episteme-check?style=flat-square&logo=npm&label=EPISTEME-CHECK&color=cb3837&labelColor=161b22)](https://www.npmjs.com/package/episteme-check)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22)](https://www.linkedin.com/in/sree-naresh-a-1762b8329/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22)](https://www.linkedin.com/in/sreenaresh1/)
 [![Kaggle](https://img.shields.io/badge/KAGGLE-PROFILE-20BEFF?style=flat-square&logo=kaggle&logoColor=white&labelColor=161b22)](https://www.kaggle.com/sreenaresh1)
 [![HuggingFace](https://img.shields.io/badge/HUGGINGFACE-MODELS-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=161b22)](https://huggingface.co/SreeNaresh)
 
@@ -94,16 +95,19 @@ Zero-config CLI (`npx episteme-check <url>`), GitHub Action, and self-healing le
 
 <div align="center">
 
-Open to open-source collaborations, engineering internships, and technical feedback — reach out on [LinkedIn](https://www.linkedin.com/in/sree-naresh-a-1762b8329/).
+Open to open-source collaborations, engineering internships, and technical feedback — visit [sreenaresh1.github.io](https://sreenaresh1.github.io/) or reach out on [LinkedIn](https://www.linkedin.com/in/sreenaresh1/).
 
 <br/>
 
 <img src="assets/footer-wave.svg" alt="Building practical systems — learning by shipping" width="100%" />
 
+<p><sub><strong>Sree Naresh A</strong> (<code>SreeNaresh1</code>) · Coimbatore, India · CS (AI &amp; Data Science) student building AI agents &amp; developer tools</sub></p>
+
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-c6ff4a?style=flat-square&logo=googlechrome&logoColor=black)](https://sreenaresh1.github.io/)
 [![GitHub](https://img.shields.io/badge/GITHUB-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/SreeNaresh1)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sree-naresh-a-1762b8329/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreenaresh1/)
 [![npm](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~sreenaresh1)
 [![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/sreenaresh1)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/LKYVVTUJ3y/)
