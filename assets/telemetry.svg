@@ -27,7 +27,7 @@
   <!-- Top bar -->
   <circle class="live-dot" cx="30" cy="27" r="4.5" fill="#3fb950"/>
   <text class="mono hdr" x="44" y="31.5">LIVE PROFILE TELEMETRY · AUTO-UPDATED EVERY 6H</text>
-  <text class="mono ts" x="936" y="31.5" text-anchor="end">UPDATED 2026-12-25 18:31 UTC</text>
+  <text class="mono ts" x="936" y="31.5" text-anchor="end">UPDATED 2026-12-26 05:13 UTC</text>
 
   <!-- 4 Metric tiles -->
   <g transform="translate(24, 48)">
