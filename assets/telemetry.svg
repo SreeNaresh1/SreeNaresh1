@@ -27,7 +27,7 @@
   <!-- Top bar -->
   <circle class="live-dot" cx="30" cy="27" r="4.5" fill="#3fb950"/>
   <text class="mono hdr" x="44" y="31.5">LIVE PROFILE TELEMETRY · AUTO-UPDATED EVERY 6H</text>
-  <text class="mono ts" x="936" y="31.5" text-anchor="end">UPDATED 2026-12-26 12:40 UTC</text>
+  <text class="mono ts" x="936" y="31.5" text-anchor="end">UPDATED 2026-12-26 21:33 UTC</text>
 
   <!-- 4 Metric tiles -->
   <g transform="translate(24, 48)">
@@ -90,21 +90,21 @@
   <g>
     <g transform="translate(24, 280)">
         <rect width="296" height="54" rx="7" fill="#131922" stroke="#222d3b"/>
+        <circle cx="16" cy="20" r="4" fill="#ef4444"/>
+        <text class="mono rec-name" x="28" y="24">Smart-Food-Order-System</text>
+        <text class="mono rec-meta" x="16" y="43">HTML · pushed 2026-12-26</text>
+      </g>
+    <g transform="translate(332, 280)">
+        <rect width="296" height="54" rx="7" fill="#131922" stroke="#222d3b"/>
         <circle cx="16" cy="20" r="4" fill="#3b82f6"/>
         <text class="mono rec-name" x="28" y="24">episteme-ai</text>
         <text class="mono rec-meta" x="16" y="43">TypeScript · pushed 2026-12-26</text>
       </g>
-    <g transform="translate(332, 280)">
+    <g transform="translate(640, 280)">
         <rect width="296" height="54" rx="7" fill="#131922" stroke="#222d3b"/>
         <circle cx="16" cy="20" r="4" fill="#f97316"/>
         <text class="mono rec-name" x="28" y="24">Counterfactual-XI</text>
         <text class="mono rec-meta" x="16" y="43">Jupyter Notebook · pushed 2026-12-26</text>
-      </g>
-    <g transform="translate(640, 280)">
-        <rect width="296" height="54" rx="7" fill="#131922" stroke="#222d3b"/>
-        <circle cx="16" cy="20" r="4" fill="#38bdf8"/>
-        <text class="mono rec-name" x="28" y="24">ThesisDefender-Kaggle</text>
-        <text class="mono rec-meta" x="16" y="43">Python · pushed 2026-12-26</text>
       </g>
   </g>
 </svg>
